@@ -1,0 +1,12 @@
+# Variables de entorno (NUNCA subir al repositorio)
+.env
+
+# Archivos de sistema
+Thumbs.db
+Desktop.ini
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo

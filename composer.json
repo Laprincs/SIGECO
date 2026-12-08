@@ -1,0 +1,9 @@
+{
+    "config": {
+        "vendor-dir": "application/vendor"
+    },
+    "require": {
+        "phpoffice/phpspreadsheet": "^1.29",
+        "spipu/html2pdf": "^5.0"
+    }
+}
